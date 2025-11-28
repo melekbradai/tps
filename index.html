@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <div id="container">
+        <h1>To Do List</h1>
+        <div id ="new-task">
+            <input type="text" placeholder="Add a New Task" id="taskInput">
+            <button id="add">Add</button>
+            <input type="text" id="searchInput" placeholder="Search a Task...">
+            <button id="search">Search</button>
+        </div>
+        <ul id ="taskList">
+        </ul>   
+        <div>
+            <button id="clear">Clear</button>
+            <div id="task-stats">
+                <span id="completed-tasks">Completed Tasks: </span>
+                <span id="total-tasks">Uncompleted Tasks: </span>
+            </div>
+        </div>
+        
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>
